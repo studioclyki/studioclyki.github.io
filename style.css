@@ -1,0 +1,62 @@
+:root{color-scheme:dark;--gold:#ffcf77;--line:#392b47}
+*{box-sizing:border-box}
+body{margin:0;background:#110e1c;color:#fff4e3;font:16px/1.55 "Segoe UI",sans-serif}
+.wrap{width:min(1160px,90%);margin:auto}
+a,button{color:inherit;text-decoration:none;font:inherit;font-weight:650;cursor:pointer}
+button{border:none;background:none}
+a:hover,button:hover,b,.mark,.eyebrow,small,article a,.mini span{color:var(--gold)}
+.nav,nav,.actions,.foot,.section-head,.platform,.brand{display:flex;align-items:center;gap:24px}
+.nav,.foot,.section-head{justify-content:space-between}
+.nav{min-height:78px;font-size:15px}
+.brand{gap:6px;font-size:23px;font-weight:900;letter-spacing:-1px}
+.mark{font-size:30px;margin-right:5px}
+.nav button{display:none}
+.cta{background:var(--gold);color:#251531;padding:10px 20px;border-radius:6px;box-shadow:0 4px #b96543;font-weight:800}
+.cta:hover{background:#ffe6a3;color:#251531}
+.hero{background:linear-gradient(90deg,#120d22ed,transparent 78%),url(vale.png) center/cover;image-rendering:pixelated}
+.hero-inner{min-height:clamp(460px,42vw,720px);display:grid;align-items:center}
+.eyebrow,article small{font:bold 13px monospace;letter-spacing:2px;text-transform:uppercase}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:"Arial Black","Segoe UI",sans-serif;font-weight:950;line-height:1.08;letter-spacing:-.055em}
+h1{font-size:clamp(58px,7.6vw,120px);margin:16px 0;text-shadow:0 6px #381839}
+p{color:#cfc5d9;max-width:620px}
+.hero p{font-size:20px;color:#fff1df;max-width:450px}
+.actions{margin-top:28px;flex-wrap:wrap}
+.section{padding:54px 0}
+h2{font-size:clamp(32px,4vw,52px);margin:10px 0 26px}
+.section-head{align-items:end;margin-bottom:26px}
+.section-head h2{margin-bottom:0}
+.games,.platforms,.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:22px}
+.game,.mini,.platform{background:#20192e;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.game,.game-body,.mini{display:flex;flex-direction:column}
+.game-body,.mini,.platform{padding:22px;gap:12px;flex:1}
+.game-body a{margin-top:auto;padding-top:10px}
+h3{font-size:23px;line-height:1.2}
+.game img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#110e1c}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#221931;display:block;margin-bottom:10px}
+.platform-section,#apoio{background:#1a1426}
+.platform i{margin-left:auto}
+.platform small{display:block;color:#cfc5d9}
+.icon svg{width:32px;display:block}
+.itch,.youtube{color:#ff666e}.jolt{color:#9ee872}.steam{color:#94ceff}
+.mini:hover,.platform:hover,.game:hover{border-color:var(--gold)}
+#apoio{padding:36px;border-radius:16px;background:linear-gradient(110deg,#432040,#231c39)}
+output{display:block;margin-top:12px}
+.foot{padding:42px 0;flex-wrap:wrap}
+@media(max-width:900px){.nav{flex-wrap:wrap;gap:12px;padding:12px 0}.nav button{display:block;order:2}.nav .cta{margin-left:auto;padding:6px 10px}nav{order:3;width:100%;display:none;flex-wrap:wrap;gap:14px}nav.open{display:flex}.hero{background-position:63% center}.brand{font-size:18px}.section-head{align-items:start;flex-direction:column;gap:12px}}
+@media(max-width:650px){.hero{background:linear-gradient(#231338 40%,transparent 78%),url(vale.png) 76% bottom/auto 58% no-repeat}.hero-inner{align-items:start;padding-top:40px;min-height:535px}.hero p{font-size:17px}.actions{font-size:14px;gap:15px}.section{padding:36px 0}.nav{gap:6px}.mark{display:none}#apoio{padding:24px}}
+
+.brand img{border-radius:12px;margin-right:4px}
+#sobre{display:flex;align-items:center;justify-content:space-between;gap:28px}
+#sobre img{width:min(34%,280px);height:auto;filter:drop-shadow(0 0 22px #7154db40)}
+@media(max-width:650px){
+.brand img{width:44px;height:44px;margin:0}
+#sobre{flex-direction:column}
+#sobre img{width:min(75%,230px)}
+}
+@media(max-width:385px){.nav .brand{font-size:15px;gap:3px}.nav .cta{padding:6px;font-size:14px}}
+
+.video-preview{display:grid;place-items:center;position:relative;aspect-ratio:16/9;background:#221931;border-radius:10px;overflow:hidden;margin-bottom:10px}
+.video-preview img{position:absolute;width:100%;height:100%;object-fit:cover}
+.video-preview::after{content:"▶";position:relative;color:white;background:#d80017;padding:5px 19px;border-radius:11px;font-size:22px}
+.video-preview:hover::after,.video-preview:focus-visible::after{background:#ff0022}
